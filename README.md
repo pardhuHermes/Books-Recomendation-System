@@ -88,7 +88,6 @@ streamlit run app.py
 ```
 ## 🧑‍💻 Execution Steps
 - First execute "main.ipynb" in kernal
-                   |
 - Then execute "streamlit run app.py" in terminal
 - 
 ## 🎯 Key Learnings
