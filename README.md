@@ -87,9 +87,10 @@ Run the Streamlit application (assuming the entry file is `app.py`):
 streamlit run app.py
 ```
 ## 🧑‍💻 Execution Steps
-- First execute "main.ipynb" in kernal
+- First execute "main.ipynb"
+- After executing main.ipynb three new pickle files will be formed in your directory
 - Then execute "streamlit run app.py" in terminal
-- 
+
 ## 🎯 Key Learnings
 
 - Practical implementation of NLP preprocessing techniques.
