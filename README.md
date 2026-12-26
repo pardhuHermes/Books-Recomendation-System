@@ -9,9 +9,6 @@ The project uses `books_metadata_large.csv`, containing book information such as
 - Publication years
 - Average ratings and rating counts
 - Book URLs and image URLs
-  
-Download required dataset : https://www.kaggle.com/datasets/jealousleopard/goodreadsbooks
-
 
 ## 🚀 Features
 
