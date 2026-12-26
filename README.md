@@ -86,7 +86,11 @@ Run the Streamlit application (assuming the entry file is `app.py`):
 ```bash
 streamlit run app.py
 ```
-
+## 🧑‍💻 Execution Steps
+- First execute "main.ipynb" in kernal
+                   |
+- Then execute "streamlit run app.py" in terminal
+- 
 ## 🎯 Key Learnings
 
 - Practical implementation of NLP preprocessing techniques.
